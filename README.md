@@ -1,5 +1,16 @@
 # Weighted Federated Synthetic Data Generation
 
+**Research question:** Can constrained client weighting improve synthetic-data fidelity over tuned size weighting when client populations are heterogeneous?
+
+| Experimental scope | Recorded evidence |
+| --- | --- |
+| Evaluation | 12 experiments; 54 matched core Adult development cells |
+| Theory | 24 proofs and 3 counterexamples |
+| Replication | Frozen Adult holdout and registered Bank Marketing replication |
+| Main finding | Tested weight corrections did not establish the registered practical advantage over size weighting |
+
+The study combines non-neural joint models, constrained optimization, mathematical analysis, and a traceable evaluation pipeline. The result is a bounded negative finding, not a universal optimality claim.
+
 **Start here:** [Results](docs/RESULTS_AND_STATISTICAL_INFERENCE.md) · [Twelve experiments](experiments/README.md) · [Complete proofs](theory/PROOFS.md) · [Report and manuscript](paper/README.md) · [Reproduce](REPRODUCIBILITY.md) · [Full artifacts](ARTIFACTS.md)
 
 The repository has two reading levels: the guides above provide the research story, while the dated source directories preserve the records behind it. [Repository guide](docs/REPOSITORY_GUIDE.md) explains which files to read and which are historical evidence.
