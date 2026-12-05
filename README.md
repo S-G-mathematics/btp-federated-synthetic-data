@@ -13,6 +13,20 @@ The study combines non-neural joint models, constrained optimization, mathematic
 
 **Start here:** [Results](docs/RESULTS_AND_STATISTICAL_INFERENCE.md) · [Twelve experiments](experiments/README.md) · [Complete proofs](theory/PROOFS.md) · [Report and manuscript](paper/README.md) · [Reproduce](REPRODUCIBILITY.md) · [Full artifacts](ARTIFACTS.md)
 
+## System at a glance
+
+```mermaid
+flowchart LR
+    A["Heterogeneous client data"] --> B["Fit local joint generators"]
+    B --> C["Released models and permitted summaries"]
+    C --> D["Server: size or constrained weights"]
+    D --> E["Sample synthetic records"]
+    E --> F["Query fidelity, conditional support and utility"]
+    A -. "Fixed empirical reference" .-> F
+```
+
+The primary comparison uses the same declared client-mass target for both weighting procedures. See the [mathematical model](#mathematical-model-and-proofs) for assumptions and [results](docs/RESULTS_AND_STATISTICAL_INFERENCE.md) for the evidence.
+
 The repository has two reading levels: the guides above provide the research story, while the dated source directories preserve the records behind it. [Repository guide](docs/REPOSITORY_GUIDE.md) explains which files to read and which are historical evidence.
 
 ![Adult frozen holdout paired differences](figures/main/adult_frozen_confirmation.png)
